@@ -5,7 +5,7 @@
 **A complete 4-Act sky-fantasy JRPG built with Godot 4.7.2.**  
 Chart 360 days across floating realms, command *The Dawn-Anchor* airship, delve into 28 custom PBR 3D dungeons, master 88 Jobs across 12 Trees, and shape the archipelago's fate through bonds and the Act IV Final Vote.
 
-**[Download v1.0.0 for Windows x64](https://github.com/hony-1234/aether-anchor/releases/latest)** | **Platform:** Windows 10/11 (64-bit) | **Engine:** Godot 4.7.2 (Forward+) | **Release:** `2026-12-28`
+**[Download v1.0.1 for Windows x64](https://github.com/hony-1234/aether-anchor/releases/latest)** | **Platform:** Windows 10/11 (64-bit) | **Engine:** Godot 4.7.2 (Forward+) | **Release:** `2026-12-28`
 
 ---
 
@@ -52,18 +52,18 @@ Chart 360 days across floating realms, command *The Dawn-Anchor* airship, delve 
 
 ## Installation (Windows x64)
 
-1. Download **`AetherAnchor_v1.0.0_Windows_x64.zip`** from the [Latest Release](https://github.com/hony-1234/aether-anchor/releases/latest).
+1. Download **`AetherAnchor_v1.0.1_Windows_x64.zip`** from the [Latest Release](https://github.com/hony-1234/aether-anchor/releases/latest).
 2. Extract the entire archive to any folder. Keep **`AetherAnchor.exe`** and **`AetherAnchor.pck`** together in the same folder.
 3. Launch **`AetherAnchor.exe`**.
    - *Windows SmartScreen note:* Because this is an unsigned indie release, Windows may show a SmartScreen warning. Click **More info** -> **Run anyway**.
 
 ### Verify SHA-256 Checksum (PowerShell)
 ```powershell
-Get-FileHash .\AetherAnchor_v1.0.0_Windows_x64.zip -Algorithm SHA256
+Get-FileHash .\AetherAnchor_v1.0.1_Windows_x64.zip -Algorithm SHA256
 ```
 Expected hash (`SHA256SUMS.txt` on the release page):
 ```text
-badee1cb06f0497370544a20573c82cf2d565a318999b8cff0911ec7b2811fa1
+ad27cc50d09d2d18328cf69d2a1e5ad24e62d5ee0d7cd83d4210a9767ee5cb3c
 ```
 
 ---
@@ -75,13 +75,13 @@ badee1cb06f0497370544a20573c82cf2d565a318999b8cff0911ec7b2811fa1
 - **RAM:** 4 GB minimum (8 GB recommended)
 - **Storage:** ~750 MB free disk space
 - **Display:** 1280x720 or higher
-- **Saves:** `%APPDATA%\Godot\app_userdata\Aether-Anchor\` (automatic `.bak` recovery)
+- **Saves:** `%APPDATA%\Godot\app_userdata\Aether-Anchor\` (automatic `.bak` recovery, compatible with `v1.0.0`)
 
 ---
 
 ## Credits & Licenses
 
-- **Game:** Aether-Anchor: Sky-Archipelago v1.0.0
+- **Game:** Aether-Anchor: Sky-Archipelago v1.0.1
 - **Engine:** [Godot Engine 4.7.2](https://godotengine.org/) (MIT License)
 - **Typography:** Crimson Text (SIL Open Font License 1.1; see bundled `OFL.txt`)
 - All third-party notices and full license texts are included inside the release archive (`CREDITS_LICENSES.txt`, `OFL.txt`).
