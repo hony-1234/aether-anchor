@@ -1,6 +1,22 @@
 # Changelog
 
-All notable features and milestones for **Aether-Anchor: Sky-Archipelago**.
+All notable features and fixes for **Aether-Anchor: Sky-Archipelago**.
+
+## [1.0.1] - 2026-12-28 (Playtest Polish & Bugfix Patch)
+
+Targeted patch addressing every issue discovered during a full live Vulkan start-to-finish playthrough of `v1.0.0`.
+
+### Bug Fixes
+- **Act I Airship Unlock Fix:** Clearing the Iron Undercroft B3F boss (`enc_undercroft_warden`) now properly sets `flag:undercroft_cleared` alongside `flag:logbook_recovered`, unlocking *The Dawn-Anchor* airship in Act I release builds. Existing `v1.0.0` saves that already recovered the logbook also unlock the airship automatically.
+- **Lingering Boss Intro Ribbon Fix:** Added `_clear_boss_intro_overlay()` in `BattleView` so the diagonal `APEX ENCOUNTER` entrance ribbon cleanly stops and hides on battle start, victory, defeat, and flee (never lingering across fast transitions onto Act Clear screens).
+- **Act IV Vote Podium Pre-Clear Lock:** `ec_vote_podium` (*Archipelago Vote Table*) in the Eternal Citadel War Room is now locked until Final Titan Kronos-IX is defeated (`flag:titan_kronos_ix_defeated`), with clear dimmed pin text and an in-world modal prompt.
+
+### UI & Balance Polish
+- **Airship & Interior HUD Clearance:** Moved interior subtitle labels and town banner labels slightly down (`y=121`) so they never touch the top-left quest objective strip. On *The Dawn-Anchor* airship during late night (`must_sleep`), the redundant floating `SLEEP · END DAY` button is now hidden so `SECRETS HERE` stays completely unobstructed; in other rooms/hubs it sits cleanly lifted (`y=594`).
+- **Defeat Modal Crown Medallion:** Centered the `◆ FALLEN IN BATTLE ◆` gold header inside the top navy crown plaque of the Defeat modal.
+- **Storm Sovereign Balance Tuning:** Added **Frost** as a secondary Phase 1 weakness (`["earth", "frost"]`), trimmed Phase 1/2 ATK and MAG slightly (`408/428 -> 368/386`, `424/442 -> 386/402`), and lowered Phase 2 Volt Wisp HP (`1160 -> 820`) for a fairer Act II curve.
+
+---
 
 ## [1.0.0] - 2026-12-28 (Gold Launch)
 
