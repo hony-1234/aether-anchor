@@ -1,0 +1,64 @@
+===============================================================================
+AETHER-ANCHOR: SKY-ARCHIPELAGO - CREDITS & THIRD-PARTY LICENSES
+Version 1.0.0
+===============================================================================
+
+GAME PRODUCTION
+---------------
+Title      : Aether-Anchor: Sky-Archipelago
+Studio     : Aether-Anchor Chronicles
+Release    : v1.0.0 (2026-12-28)
+Copyright  : (c) 2026 Aether-Anchor Chronicles. All rights reserved.
+
+Design, Narrative, Systems, Art Pipeline, 3D Dungeons & Audio Direction:
+  Aether-Anchor Chronicles
+
+SPECIAL THANKS
+--------------
+Thank you to every player, playtester, and supporter who helped refine all
+four Acts of the Sky-Archipelago saga.
+
+-------------------------------------------------------------------------------
+THIRD-PARTY SOFTWARE & FONT LICENSES
+-------------------------------------------------------------------------------
+
+1. GODOT ENGINE 4.7.2
+   Website: https://godotengine.org
+   License: MIT License
+
+   Copyright (c) 2014-present Godot Engine contributors.
+   Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+   Note: Godot Engine includes additional third-party open-source components
+   (such as FreeType, libvorbis, libogg, Vulkan headers, and others) under
+   their respective permissive licenses. See the Godot Engine documentation for
+   full upstream notices.
+
+2. CRIMSON TEXT TYPEFACE (Regular & Bold)
+   Source : https://github.com/googlefonts/Crimson
+   License: SIL Open Font License, Version 1.1
+
+   Copyright 2010 The Crimson Text Project Authors
+   (https://github.com/googlefonts/Crimson)
+
+   The full text of the SIL Open Font License, Version 1.1 is bundled in this
+   release folder as OFL.txt and is also available at:
+   https://scripts.sil.org/OFL
