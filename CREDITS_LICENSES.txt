@@ -1,13 +1,13 @@
 ===============================================================================
 AETHER-ANCHOR: SKY-ARCHIPELAGO - CREDITS & THIRD-PARTY LICENSES
-Version 1.0.0
+Version 1.0.1
 ===============================================================================
 
 GAME PRODUCTION
 ---------------
 Title      : Aether-Anchor: Sky-Archipelago
 Studio     : Aether-Anchor Chronicles
-Release    : v1.0.0 (2026-12-28)
+Release    : v1.0.1 (2026-12-28)
 Copyright  : (c) 2026 Aether-Anchor Chronicles. All rights reserved.
 
 Design, Narrative, Systems, Art Pipeline, 3D Dungeons & Audio Direction:
